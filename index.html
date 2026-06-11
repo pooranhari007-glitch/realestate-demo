@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prestige Homes — Premium residential properties for sale. Houses and apartments with expert guidance.">
+  <title>Prestige Homes — Premium Real Estate</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="demo-banner">Demo Preview · Final build available on WordPress or Wix for easy listing updates</div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Prestige <span>Homes</span></a>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="listings.html">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn">Enquire Now</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="nav-mobile">
+      <a href="index.html">Home</a>
+      <a href="listings.html">Properties</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-label">Premium Real Estate</span>
+        <h1>Find Your Perfect Home</h1>
+        <p>Discover exceptional houses and apartments for sale. Expert guidance, stunning properties, and a seamless buying experience.</p>
+        <div class="hero-btns">
+          <a href="listings.html" class="btn">View Properties</a>
+          <a href="contact.html" class="btn btn-outline">Book a Viewing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container stats-grid">
+      <div><span class="stat-num">150+</span><span class="stat-label">Properties Sold</span></div>
+      <div><span class="stat-num">12</span><span class="stat-label">Years Experience</span></div>
+      <div><span class="stat-num">98%</span><span class="stat-label">Client Satisfaction</span></div>
+      <div><span class="stat-num">24</span><span class="stat-label">Active Listings</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Featured Listings</span>
+        <h2>Properties For Sale</h2>
+        <p>Handpicked residential homes and apartments — updated regularly with new listings.</p>
+      </div>
+      <div id="featured-listings" class="listings-grid"></div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="listings.html" class="btn btn-dark">View All Properties</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:#fff;">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80" alt="Real estate team">
+      </div>
+      <div class="about-content">
+        <span class="section-label">Why Choose Us</span>
+        <h2>Your Trusted Real Estate Partner</h2>
+        <p>We specialise in residential sales — from city apartments to family homes. Our team provides personalised service, market expertise, and support from first viewing to keys in hand.</p>
+        <p>No payment processing on-site — just beautiful listings and direct enquiries. Perfect for buyers who want clarity and agents who want quality leads.</p>
+        <a href="about.html" class="btn btn-dark" style="margin-top:12px;">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2>Ready to Find Your New Home?</h2>
+      <p>Get in touch for viewings, valuations, or advice on our current listings.</p>
+      <a href="contact.html" class="btn">Contact Us Today</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Prestige <span>Homes</span></a>
+          <p>Premium residential real estate. Showcasing houses and apartments for sale with expert local knowledge.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <div class="footer-links">
+            <a href="listings.html">All Properties</a>
+            <a href="listings.html">Houses</a>
+            <a href="listings.html">Apartments</a>
+          </div>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="tel:+15551234567">+1 (555) 123-4567</a>
+            <a href="mailto:hello@prestigehomes.com">hello@prestigehomes.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Prestige Homes. All rights reserved.</span>
+        <span>Demo site for proposal purposes</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/properties.js"></script>
+  <script src="js/main.js"></script>
+  <script>initListings('featured-listings', 'all', 3);</script>
+</body>
+</html>

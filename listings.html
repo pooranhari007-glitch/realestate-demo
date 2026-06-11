@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Properties For Sale — Prestige Homes</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="demo-banner">Demo Preview · Final build available on WordPress or Wix for easy listing updates</div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Prestige <span>Homes</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="listings.html" class="active">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn">Enquire Now</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="nav-mobile">
+      <a href="index.html">Home</a>
+      <a href="listings.html">Properties</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Properties For Sale</h1>
+      <p>Browse our collection of houses and apartments. Filter by type and enquire directly — no online payments, just quality listings.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All Properties</button>
+        <button class="filter-btn" data-filter="house">Houses</button>
+        <button class="filter-btn" data-filter="apartment">Apartments</button>
+      </div>
+      <div id="listings-grid" class="listings-grid"></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2>Can't Find What You're Looking For?</h2>
+      <p>Tell us your requirements — we'll notify you when a matching property becomes available.</p>
+      <a href="contact.html" class="btn">Send an Enquiry</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Prestige <span>Homes</span></a>
+          <p>Premium residential real estate. Showcasing houses and apartments for sale.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <div class="footer-links">
+            <a href="listings.html">All Properties</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="tel:+15551234567">+1 (555) 123-4567</a>
+            <a href="mailto:hello@prestigehomes.com">hello@prestigehomes.com</a>
+          </div>
+        </div>
+        <div></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Prestige Homes. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/properties.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    initListings('listings-grid');
+    initFilters();
+  </script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Details — Prestige Homes</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="demo-banner">Demo Preview · Final build available on WordPress or Wix for easy listing updates</div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Prestige <span>Homes</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="listings.html" class="active">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn">Enquire Now</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="nav-mobile">
+      <a href="index.html">Home</a>
+      <a href="listings.html">Properties</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="property-detail" id="property-detail">
+    <div class="container">
+      <div class="property-gallery-main">
+        <img id="gallery-main" src="" alt="Property">
+      </div>
+      <div id="gallery-thumbs" class="property-gallery-thumbs"></div>
+
+      <div class="detail-grid">
+        <div>
+          <div class="detail-price" id="detail-price"></div>
+          <h1 class="detail-title" id="detail-title"></h1>
+          <div class="detail-location" id="detail-location"></div>
+
+          <div class="detail-meta">
+            <div class="detail-meta-item"><strong id="detail-beds">—</strong><span>Bedrooms</span></div>
+            <div class="detail-meta-item"><strong id="detail-baths">—</strong><span>Bathrooms</span></div>
+            <div class="detail-meta-item"><strong id="detail-sqft">—</strong><span>Sq Ft</span></div>
+            <div class="detail-meta-item"><strong id="detail-type">—</strong><span>Property Type</span></div>
+          </div>
+
+          <p class="detail-desc" id="detail-desc"></p>
+          <h3 style="margin-bottom:12px;color:var(--navy);">Features</h3>
+          <div id="features-list" class="features-list"></div>
+        </div>
+
+        <aside class="enquiry-card">
+          <h3>Enquire About This Property</h3>
+          <p>Fill in your details and we'll get back to you within 24 hours.</p>
+          <form class="enquiry-form">
+            <input type="hidden" name="property" value="">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" required placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" required placeholder="you@email.com">
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" placeholder="+1 555 000 0000">
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="I'd like to schedule a viewing..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark" style="width:100%;">Send Enquiry</button>
+          </form>
+          <div class="phone-cta">
+            <span>📞</span>
+            <div>
+              <small style="color:var(--muted);">Or call us directly</small><br>
+              <a href="tel:+15551234567">+1 (555) 123-4567</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border:none;padding:0;">
+        <span>&copy; 2026 Prestige Homes. <a href="listings.html" style="color:var(--gold);">← Back to listings</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/properties.js"></script>
+  <script src="js/main.js"></script>
+  <script>initPropertyDetail();</script>
+</body>
+</html>
